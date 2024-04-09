@@ -1,1 +1,1 @@
-Welcome to the spring-boot-example wiki!
+Welcome to the spring-boot-extension wiki!
